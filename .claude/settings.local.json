@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:api.pharmgkb.org)",
+      "WebSearch",
+      "WebFetch(domain:www.pharmgkb.org)",
+      "WebFetch(domain:www.clinpgx.org)",
+      "Bash(bash:*)"
+    ]
+  }
+}

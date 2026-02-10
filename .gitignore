@@ -1,0 +1,78 @@
+# =========================
+# Sensitive / Personal Data
+# =========================
+
+# Genome files (raw DNA data - NEVER commit these)
+data/genome.txt
+data/dna-*.txt
+
+# Generated reports (contain personal health information)
+reports/*.md
+reports/*.json
+
+# Backend uploads (user-uploaded genomes and per-job results)
+backend/uploads/
+
+# Any personal report files in root
+susan-laverty.md
+
+# =========================
+# Large Reference Databases
+# =========================
+# These are downloadable from ClinVar / PharmGKB (see CLAUDE.md)
+data/clinvar_alleles.tsv
+data/clinvar_alleles.tsv.gz
+data/clinical_annotations.tsv
+data/clinical_ann_alleles.tsv
+data/clinical_ann_evidence.tsv
+data/clinical_ann_history.tsv
+data/pharmgkb_annotations.zip
+data/snpedia.gff
+
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+env/
+
+# =========================
+# Frontend
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# =========================
+# Environment / Secrets
+# =========================
+.env
+.env.*
+*.key
+*.pem
+
+# =========================
+# Logs
+# =========================
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# =========================
+# Editor / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+*.sw?
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+Thumbs.db
